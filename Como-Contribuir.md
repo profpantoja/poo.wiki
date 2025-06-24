@@ -178,21 +178,25 @@ E então rode:
 ```bash
 git merge upstream/main
 ```
+6. Atualizar seu GitHub com a nova main:
+```bash
+git push origin main
+```
+Agora seu código tanto na IDE e no repositório devem estar atualizados.
+
 * Sempre use nomes descritivos para suas branches.
 
 * Commits pequenos e bem descritos ajudam a manter o repositório organizado.
 
-### 📥 Criar uma branch a partir de outra
-Se quiser criar uma nova branch baseada em outra já existente:
-
+* Se quiser criar uma nova branch baseada em outra já existente:
 ```bash
-git checkout -b wip-nova-branch
+git checkout -b wip-seunome-exercicios-14-ao-20
 ```
-
+⚠️ Importante: sempre certifique-se de estar na branch correta antes de criar uma nova (geralmente na main).
 ***
 
 ### 🧭 Em caso de dúvida...
-* Se algo der errado:
+Se algo der errado:
 
 * Pergunte ao professor ou monitores.
 
