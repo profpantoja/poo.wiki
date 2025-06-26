@@ -1,3 +1,11 @@
+# Sumário
+
+- [Visão Geral](#visão-geral)
+- [Objetivos](#objetivos)
+- [📁 Estrutura do Projeto](#-estrutura-do-projeto)
+- [Colaboração](#colaboração)
+- [Importância do Repositório](#importância-do-repositório)
+
 # Visão Geral
 Este repositório reúne materiais, atividades e exemplos práticos das disciplinas **Linguagens e Técnicas de Programação II** e **Introdução à Orientação a Objetos**, ofertadas no curso de **Sistemas de Informação** (ou áreas correlatas).
 
