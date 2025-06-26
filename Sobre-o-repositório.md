@@ -49,3 +49,4 @@ Consulte a página [Como Contribuir](./Como-Contribuir) para instruções detalh
 Ao utilizar ferramentas como **Git** e **GitHub**, este repositório também introduz os estudantes a práticas modernas de **desenvolvimento colaborativo**, **controle de versão** e **organização de código** — competências essenciais tanto no mercado profissional quanto no ambiente acadêmico.
 
 > 💡 *Este repositório é construído coletivamente. Quanto mais você interage com ele, mais aprendizado você constrói para si e para a turma!*
+### [🠔Voltar](./Home)
