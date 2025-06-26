@@ -5,8 +5,8 @@
 - [🔸 GitHub (Hospedagem de Código)](#-github-hospedagem-de-código)
 - [🗂️ Abas do GitHub](#️-abas-do-github)
 - [🧭 Padrão de Projeto MVC (Model-View-Controller)](#-padrão-de-projeto-mvc-model-view-controller)
-- [🎲 Manipulação de Arquivos em Java](#🎲manipulação-de-arquivos-em-java)
-- [💾 Estrutura de Projeto Java (com Visual Studio Code)](#💾estrutura-de-projeto-java-com-visual-studio-code)
+- [🎲 Manipulação de Arquivos em Java](#-manipulação-de-arquivos-em-java)
+- [💾 Estrutura de Projeto Java (com Visual Studio Code)](#-estrutura-de-projeto-java-com-visual-studio-code)
 
 ### 🧱 Conceitos Fundamentais
 * **Classe**: Estrutura que define os atributos (variáveis) e comportamentos (métodos) de um objeto. Ex: class Pessoa { ... }
