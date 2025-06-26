@@ -1,5 +1,3 @@
-# Sumário
-
 - [Sobre](#sobre)
 - [Pré-requisitos](#pré-requisitos)
 - [O que significa “contribuir”?](#o-que-significa-contribuir)
@@ -11,10 +9,11 @@
   - [5. Crie um commit com uma mensagem clara](#5-crie-um-commit-com-uma-mensagem-clara)
   - [6. Envie sua branch para o GitHub (push)](#6-envie-sua-branch-para-o-github-push)
   - [7. Crie um Pull Request](#7-crie-um-pull-request)
-- [🛠️ Dicas úteis](#-dicas-úteis)
-- [🧭 Em caso de dúvida...](#-em-caso-de-dúvida)
+- [Dicas úteis](#dicas-úteis)
+- [Em caso de dúvida...](#em-caso-de-dúvida)
 
-## Sobre
+# Como Contribuir
+
 Esta página foi criada especialmente para te ajudar a contribuir com o repositório da disciplina, mesmo que você **nunca tenha usado Git ou GitHub antes**. O passo a passo abaixo explica tudo com calma e exemplos.
 
 ---
@@ -144,7 +143,7 @@ Agora o professor poderá revisar e aceitar sua contribuição.
 ***
 
 
-## 🛠️ Dicas úteis
+## Dicas úteis
 
 * Verifique se seu fork está atualizado com a main do repositório original. Importante para quem já realizou pull request e deseja realizar uma nova contribuição.
 Para atualizar o repositório original para sua cópia (fork) e IDE, realize os seguintes comandos:
@@ -193,24 +192,20 @@ E então rode:
 ```bash
 git merge upstream/main
 ```
-6. Atualizar seu GitHub com a nova main:
-```bash
-git push origin main
-```
-Agora seu código tanto na IDE e no repositório devem estar atualizados.
-
 * Sempre use nomes descritivos para suas branches.
 
 * Commits pequenos e bem descritos ajudam a manter o repositório organizado.
 
-* Se quiser criar uma nova branch baseada em outra já existente:
+### 📥 Criar uma branch a partir de outra
+Se quiser criar uma nova branch baseada em outra já existente:
+
 ```bash
-git checkout -b wip-seunome-exercicios-14-ao-20
+git checkout -b wip-nova-branch
 ```
-⚠️ Importante: sempre certifique-se de estar na branch correta antes de criar uma nova (geralmente na main).
+
 ***
 
-### 🧭 Em caso de dúvida...
+### Em caso de dúvida...
 * Se algo der errado:
 
    * Pergunte ao professor ou monitores.
@@ -218,4 +213,4 @@ git checkout -b wip-seunome-exercicios-14-ao-20
    * Consulte os tutoriais da wiki.
 
    * Use o comando git status para ver o que está acontecendo.
-### [🠔Voltar](./Home)
+
