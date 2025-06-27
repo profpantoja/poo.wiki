@@ -81,4 +81,5 @@
 ## 📘 X. Reproduzir a apostila: **[Java – Web com Hibernate + Struts (Sessão das Dez)](https://turing.pro.br/kadupantoja/wp-content/uploads/2019/04/JAVA-WEB-COM-HIBERNATE-STRUTS-Sess%C3%A3o-das-Dez.pdf)**
 
 - ✅ Pode reutilizar a base de dados da playlist "[Construindo uma Aplicação em Java com MVC + Swing + BD](https://www.youtube.com/playlist?list=PLdvD02W3316JtVoctAc_Dg_1PefHgaFYI)"  
-- ⚙️ Atenção para a **versão das tecnologias** utilizadas  
+- ⚙️ Atenção para a **versão das tecnologias** utilizadas
+### [🠔Voltar](./Home)
