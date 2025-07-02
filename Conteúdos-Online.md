@@ -28,4 +28,9 @@
 
 ---
 
+Para contribuir, sigam o ppt abaixo para inserir as informações das aulas. Tentem seguir o mesmo modelo das aulas 01 a 05. 
+[Modelo_ppt_Java.pptx](https://github.com/user-attachments/files/21011211/Modelo_ppt_Java.pptx)
+>> Prestem atenção na nomenclatura: Java-Básico_aula-0X-título
+
+
 🠔 [Voltar](#conteúdos-online)
