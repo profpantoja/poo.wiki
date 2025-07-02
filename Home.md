@@ -13,6 +13,5 @@ Aqui você encontrará informações organizadas para facilitar o entendimento d
 
 ## 📤​ Material complementar
 
-- [📓 VSCode](#-vscode)
-- [📓 Git](#-git)
-- [📓 +info](#-extra)
+- [📓 VSCode](#-vscode) - EM CONSTRUÇÃO
+- [📓 Git](#-git) - EM CONSTRUÇÃO
