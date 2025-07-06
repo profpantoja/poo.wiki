@@ -8,29 +8,24 @@
 
 1. [Variáveis e Tipos Primitivos](https://youtu.be/qMXkwJKB1G4) | [Download da Aula em PDF](https://github.com/user-attachments/files/20970799/Java-Basico_aula-01-variaveis_tipoPrimitivos.pdf) | [Download da Aula em PPT](https://github.com/user-attachments/files/20970801/Java-Basico_aula-01-variaveis_tipoPrimitivos.pptx)
 
-2. [Classes Executáveis](https://youtu.be/Giv209gfwrA) | [Download da Aula em PDF](https://github.com/joaofroez/java-exercicios/releases/download/v1.0/Aula-Java-Basico-Pantoja.pdf) | [Download da Aula em PPT](https://github.com/joaofroez/java-exercicios/releases/download/v1.0/Aula-Java-Basico-Pantoja.pptx)  << EM FINALIZAÇÃO
+2. [Classes Executáveis](https://youtu.be/Giv209gfwrA) | [Download da Aula em PDF](https://github.com/user-attachments/files/21083049/Java-Basico_aula-02.-.Classes.Executaveis.pdf) | [Download da Aula em PPT](https://github.com/user-attachments/files/21083047/Java-Basico_aula-02.-.Classes.Executaveis.pptx)
 
-3. [Classes](https://youtu.be/Noam3j9t0rY)  | [Download da Aula em PDF](https://github.com/joaofroez/java-exercicios/releases/download/v1.0/Aula-Java-Basico-Pantoja.pdf) | [Download da Aula em PPT](https://github.com/joaofroez/java-exercicios/releases/download/v1.0/Aula-Java-Basico-Pantoja.pptx) << EM FINALIZAÇÃO
+3. [Classes](https://youtu.be/Noam3j9t0rY)  | [Download da Aula em PDF](https://github.com/user-attachments/files/21084037/Java-Basico_aula-03.-.Classes.pdf) | [Download da Aula em PPT](https://github.com/user-attachments/files/21084038/Java-Basico_aula-03.-.Classes.pptx)
 
-4. [Objetos](https://youtu.be/X1PJF-D4huk)  | [Download da Aula em PDF](https://github.com/joaofroez/java-exercicios/releases/download/v1.0/Aula-Java-Basico-Pantoja.pdf) | [Download da Aula em PPT](https://github.com/joaofroez/java-exercicios/releases/download/v1.0/Aula-Java-Basico-Pantoja.pptx) << EM FINALIZAÇÃO
+4. [Objetos](https://youtu.be/X1PJF-D4huk)  | [Download da Aula em PDF](https://github.com/user-attachments/files/21084660/Java-Basico_aula-04.-.Objetos.pdf) | [Download da Aula em PPT](https://github.com/user-attachments/files/21084662/Java-Basico_aula-04.-.Objetos.pptx)
 
-5. [Pacotes](https://youtu.be/V3f9lfeuFUc) | [Download da Aula em PDF](https://github.com/joaofroez/java-exercicios/releases/download/v1.0/Aula-Java-Basico-Pantoja.pdf) | [Download da Aula em PPT](https://github.com/joaofroez/java-exercicios/releases/download/v1.0/Aula-Java-Basico-Pantoja.pptx) << EM FINALIZAÇÃO
+5. [Pacotes](https://youtu.be/V3f9lfeuFUc) | [Download da Aula em PDF](https://github.com/user-attachments/files/21085068/Java-Basico_aula-05.-.Pacotes.pdf) | [Download da Aula em PPT](https://github.com/user-attachments/files/21085069/Java-Basico_aula-05.-.Pacotes.pptx)
 
-6. [Visibilidade de Atributos](https://youtu.be/ya0jZE7aeD4)  
-7. [Visibilidade de Métodos](https://youtu.be/3ELdMHklkNI) 
-8. [Parâmetros](https://youtu.be/NPDJp7rs9Kc)  
-9. [Encapsulamento](https://youtu.be/ib7CfoNXL8Y)  
-10. [Construtor](https://youtu.be/ifQH1B_e5Fc)
-11. [Sobrecarga de Métodos](https://www.youtube.com/watch?v=UylSGcikxf8&list=PLdvD02W3316KtCwuO_I-lslwwS3788TJx&index=12&pp=iAQB)
-12. [Herança](https://www.youtube.com/watch?v=7PP0lb10p1k&list=PLdvD02W3316KtCwuO_I-lslwwS3788TJx&index=13&pp=iAQB)
-13. [Classes abstratas](https://www.youtube.com/watch?v=E1ruNBI3aUE&list=PLdvD02W3316KtCwuO_I-lslwwS3788TJx&index=14&pp=iAQB)
-14. [Interface](https://www.youtube.com/watch?v=f-jMTxQ-x64&list=PLdvD02W3316KtCwuO_I-lslwwS3788TJx&index=15&pp=iAQB)
+6. [Visibilidade de Atributos](https://youtu.be/ya0jZE7aeD4)   - EM DESENVOLVIMENTO
+7. [Visibilidade de Métodos](https://youtu.be/3ELdMHklkNI)  - EM DESENVOLVIMENTO
+8. [Parâmetros](https://youtu.be/NPDJp7rs9Kc)   - EM DESENVOLVIMENTO
+9. [Encapsulamento](https://youtu.be/ib7CfoNXL8Y)   - EM DESENVOLVIMENTO
+10. [Construtor](https://youtu.be/ifQH1B_e5Fc)   - EM DESENVOLVIMENTO
+11. [Sobrecarga de Métodos](https://www.youtube.com/watch?v=UylSGcikxf8&list=PLdvD02W3316KtCwuO_I-lslwwS3788TJx&index=12&pp=iAQB)  - EM DESENVOLVIMENTO
+12. [Herança](https://www.youtube.com/watch?v=7PP0lb10p1k&list=PLdvD02W3316KtCwuO_I-lslwwS3788TJx&index=13&pp=iAQB)  - EM DESENVOLVIMENTO
+13. [Classes abstratas](https://www.youtube.com/watch?v=E1ruNBI3aUE&list=PLdvD02W3316KtCwuO_I-lslwwS3788TJx&index=14&pp=iAQB)  - EM DESENVOLVIMENTO
+14. [Interface](https://www.youtube.com/watch?v=f-jMTxQ-x64&list=PLdvD02W3316KtCwuO_I-lslwwS3788TJx&index=15&pp=iAQB)  - EM DESENVOLVIMENTO
 
 ---
-
-Para contribuir, sigam o ppt abaixo para inserir as informações das aulas. Tentem seguir o mesmo modelo das aulas 01 a 05. 
-[Modelo_ppt_Java.pptx](https://github.com/user-attachments/files/21011211/Modelo_ppt_Java.pptx)
->> Prestem atenção na nomenclatura: Java-Básico_aula-0X-título
-
 
 🠔 [Voltar](#conteúdos-online)
