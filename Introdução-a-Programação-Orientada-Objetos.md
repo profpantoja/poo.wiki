@@ -142,6 +142,7 @@ Herança permite que uma classe (subclasse) herde atributos e métodos de outra 
 
 Polimorfismo permite que objetos de diferentes classes respondam à mesma mensagem (chamada de método) de maneiras específicas. A palavra significa "muitas formas".
 
+---
 
 ### 📥 Faça o download da apresentação 
 
