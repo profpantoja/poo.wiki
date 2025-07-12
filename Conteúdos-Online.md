@@ -22,7 +22,16 @@
 9. [Encapsulamento](https://youtu.be/ib7CfoNXL8Y)   - EM DESENVOLVIMENTO
 10. [Construtor](https://youtu.be/ifQH1B_e5Fc)   - EM DESENVOLVIMENTO
 11. [Sobrecarga de Métodos](https://www.youtube.com/watch?v=UylSGcikxf8&list=PLdvD02W3316KtCwuO_I-lslwwS3788TJx&index=12&pp=iAQB)  - EM DESENVOLVIMENTO
-12. [Herança](https://www.youtube.com/watch?v=7PP0lb10p1k&list=PLdvD02W3316KtCwuO_I-lslwwS3788TJx&index=13&pp=iAQB)  - EM DESENVOLVIMENTO
+
+
+
+
+
+12. [Herança](https://www.youtube.com/watch?v=7PP0lb10p1k&list=PLdvD02W3316KtCwuO_I-lslwwS3788TJx&index=13&pp=iAQB) | [Download da Aula em PDF](https://github.com/user-attachments/files/21196954/Heranca.pdf) | [Download da Aula em PPT](https://github.com/user-attachments/files/21196947/Heranca.pptx)
+
+
+
+
 13. [Classes abstratas](https://www.youtube.com/watch?v=E1ruNBI3aUE&list=PLdvD02W3316KtCwuO_I-lslwwS3788TJx&index=14&pp=iAQB)  - EM DESENVOLVIMENTO
 14. [Interface](https://www.youtube.com/watch?v=f-jMTxQ-x64&list=PLdvD02W3316KtCwuO_I-lslwwS3788TJx&index=15&pp=iAQB)  - EM DESENVOLVIMENTO
 
