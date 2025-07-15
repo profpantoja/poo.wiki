@@ -17,7 +17,7 @@
 5. [Pacotes](https://youtu.be/V3f9lfeuFUc) | [Download da Aula em PDF](https://github.com/user-attachments/files/21085068/Java-Basico_aula-05.-.Pacotes.pdf) | [Download da Aula em PPT](https://github.com/user-attachments/files/21085069/Java-Basico_aula-05.-.Pacotes.pptx)
 
 6. [Visibilidade de Atributos](https://youtu.be/ya0jZE7aeD4) | [Download da Aula em PDF](https://github.com/user-attachments/files/21226137/AULA.6.Java.Basico.Visibilidade.de.Atributos_.pdf) | [Download da Aula em PPT](https://github.com/user-attachments/files/21226144/AULA.6.Java.Basico.Visibilidade.de.Atributos_.pptx)
-7. [Visibilidade de Métodos](https://youtu.be/3ELdMHklkNI)  - EM DESENVOLVIMENTO
+7. [Visibilidade de Métodos](https://youtu.be/3ELdMHklkNI)  | [Download da Aula em PDF](https://github.com/user-attachments/files/21228325/AULA.7.Java.Basico.Visibilidade.de.Metodos_.pdf) | [Download da Aula em PPT](https://github.com/user-attachments/files/21228345/AULA.7.Java.Basico.Visibilidade.de.Metodos_.pptx)
 8. [Parâmetros](https://youtu.be/NPDJp7rs9Kc)   - EM DESENVOLVIMENTO
 9. [Encapsulamento](https://youtu.be/ib7CfoNXL8Y)   - EM DESENVOLVIMENTO
 10. [Construtor](https://youtu.be/ifQH1B_e5Fc)   - EM DESENVOLVIMENTO
